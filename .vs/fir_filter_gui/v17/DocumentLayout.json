@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ambig\\source\\repos\\fir_filter_gui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3938C2F7-788A-4A6C-8059-EEB67B8B42D6}|fir_filter_gui.pyproj|C:\\Users\\ambig\\source\\repos\\fir_filter_gui\\fir_filter_gui.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3938C2F7-788A-4A6C-8059-EEB67B8B42D6}|fir_filter_gui.pyproj|solutionrelative:fir_filter_gui.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fir_filter_gui.py",
+              "DocumentMoniker": "C:\\Users\\ambig\\source\\repos\\fir_filter_gui\\fir_filter_gui.py",
+              "RelativeDocumentMoniker": "fir_filter_gui.py",
+              "ToolTip": "C:\\Users\\ambig\\source\\repos\\fir_filter_gui\\fir_filter_gui.py",
+              "RelativeToolTip": "fir_filter_gui.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-28T12:57:18.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
